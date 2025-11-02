@@ -1,0 +1,145 @@
+/* ============= Base ============= */
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  background-color: #FDFDFC;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  background-color: #FFF6F0;
+  padding: 1.8rem 1rem 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-bottom: 3px solid #FADADD;
+}
+
+header h1 {
+  font-weight: 700;
+  color: #444;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* ============= Tabs (Navigation) ============= */
+.tabs {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.tab-button {
+  background: #E3F2FD;
+  border: none;
+  border-radius: 20px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+  background: #BBDEFB;
+}
+
+.tab-button.active {
+  background: #A5D6A7;
+  color: #fff;
+}
+
+/* ============= Main Content ============= */
+main {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+section {
+  display: none;
+  width: 100%;
+  max-width: 950px;
+}
+
+.active-section {
+  display: block;
+}
+
+/* ============= Home Section ============= */
+.intro-card {
+  background: #FFFDFD;
+  border: 2px solid #FADADD;
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.image-grid img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.image-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ============= Activity Cards ============= */
+.activity-card {
+  padding: 1.8rem 2rem;
+  border-radius: 16px;
+  margin-top: 2rem;
+  color: #333;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.07);
+}
+
+.activity-card img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+.activity-card.blue {
+  background-color: #E3F2FD;
+  border-left: 8px solid #90CAF9;
+}
+
+.activity-card.pink {
+  background-color: #FCE4EC;
+  border-left: 8px solid #F48FB1;
+}
+
+.activity-card.green {
+  background-color: #E8F5E9;
+  border-left: 8px solid #81C784;
+}
+
+/* ============= Footer ============= */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #FFF6F0;
+  border-top: 3px solid #FADADD;
+  font-size: 0.9rem;
+  color: #444;
+}

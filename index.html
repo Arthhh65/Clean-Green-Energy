@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clean Energy Concepts | Arth Joshi</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <h1>Clean Energy Concepts</h1>
+    <p class="subtitle">Portfolio by Arth Joshi | RA2311003012146 | Section O2</p>
+    <div class="tabs">
+      <button class="tab-button active" onclick="showSection('home')">Home</button>
+      <button class="tab-button" onclick="showSection('activity1')">Activity 1</button>
+      <button class="tab-button" onclick="showSection('activity2')">Activity 2</button>
+      <button class="tab-button" onclick="showSection('activity3')">Activity 3</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="active-section">
+      <div class="intro-card">
+        <h2>Welcome to My Energy Design Portfolio</h2>
+        <p>Renewable energy plays a critical role in addressing global environmental challenges and is increasingly integrated with computer science and engineering to optimize energy efficiency, system control, and smart grid management.</p>
+        <p>
+          This website showcases three innovative clean energy systems designed around sustainable technology:
+          <strong>Wind Energy, Solar Smart Lighting,</strong> and <strong>Waste-to-Energy Conversion</strong>.
+        </p>
+        <p>Each section includes a block diagram and a short explanation of how energy is sourced, converted, and applied in real-world contexts.</p>
+        <p>In the context of the Fourth Industrial Revolution (Industry 4.0), renewable energy systems are increasingly intertwined with advanced computing technologies such as automation, artificial intelligence, and big data analytics. These technologies enable real-time monitoring, predictive maintenance, and optimization of energy systems, enhancing their reliability and efficiency. The integration of computer systems facilitates smarter energy management, contributing to sustainable industrial growth and environmental stewardship.</p>
+      </div>
+
+      <div class="image-grid">
+        <img src="images/1.jpg" alt="Wind turbine system">
+        <img src="images/3.jpg" alt="Solar streetlight diagram">
+        <img src="images/2.jpg" alt="Waste-to-energy concept">
+      </div>
+
+      <section class="importance-section">
+        <h2>Why Renewable Energy Matters</h2>
+        <p>Achieving sustainability goals and carbon neutrality requires a shift towards renewable energy sources that reduce greenhouse gas emissions and preserve natural resources for future generations.</p>
+        <p>The integration of smart systems and IoT technologies enables real-time monitoring, predictive maintenance, and efficient energy distribution, making renewable energy solutions more reliable and scalable.</p>
+        <p>Furthermore, the role of government policies, educational initiatives, and continuous innovation is pivotal in accelerating the adoption of renewable energy. Effective legislation and incentives drive investment and infrastructure development, while education raises awareness and builds a skilled workforce. Innovation in technology and business models ensures that renewable energy solutions remain cost-effective and adaptable to diverse contexts.</p>
+      </section>
+    </section>
+
+    <!-- Activity 1 -->
+    <section id="activity1">
+      <div class="activity-card blue">
+        <h2>Activity 1: Wind Turbine Power Generation</h2>
+        <img src="images/4.jpg" alt="Wind turbine block diagram">
+        <p><strong>Source of Energy:</strong> The wind’s kinetic energy drives turbine blades.</p>
+        <p><strong>Conversion:</strong> Blades rotate a generator that converts mechanical energy into electricity.</p>
+        <p><strong>Utilization:</strong> Power is used for local grids, small industries, and battery storage.</p>
+        <p><strong>Relevance:</strong> Ideal for coastal or hilly areas, promoting rural electrification.</p>
+        <h3>Technical Insight</h3>
+        <p>Modern wind turbines employ advanced control systems and IoT sensors to optimize blade pitch and rotation speed, maximizing energy output while minimizing mechanical stress and downtime through predictive analytics.</p>
+        <p>The aerodynamic design of turbine blades is critical to maximizing the capture of wind energy. Blades are shaped to create lift, similar to airplane wings, allowing efficient conversion of wind kinetic energy into rotational motion. Computational fluid dynamics (CFD) simulations are often used to refine blade profiles for optimal performance under varying wind conditions.</p>
+        <p>Energy conversion efficiency depends on factors such as wind speed variability, mechanical losses, and generator design. Innovations in materials and engineering have improved turbine durability and output. Additionally, computing technologies analyze performance data to identify inefficiencies and forecast maintenance needs, thereby increasing operational uptime and lifespan.</p>
+        <p>Advanced analytics platforms aggregate sensor data from turbines to monitor structural health, environmental conditions, and power output. Machine learning algorithms predict potential failures and optimize energy capture strategies in real-time, enabling adaptive control systems that respond dynamically to changing wind patterns.</p>
+      </div>
+    </section>
+
+    <!-- Activity 2 -->
+    <section id="activity2">
+      <div class="activity-card pink">
+        <h2>Activity 2: Smart Solar Street Lighting</h2>
+        <img src="images/5.jpg" alt="Solar street light diagram">
+        <p><strong>Source of Energy:</strong> Photovoltaic panels convert sunlight into electricity.</p>
+        <p><strong>Conversion:</strong> Energy stored in Li-ion batteries powers LEDs using motion sensors.</p>
+        <p><strong>Utilization:</strong> Provides automatic lighting in urban and rural streets.</p>
+        <p><strong>Relevance:</strong> Reduces grid dependency and enhances public safety sustainably.</p>
+        <h3>Technical Insight</h3>
+        <p>IoT-enabled smart lighting systems use motion detection and adaptive brightness controls to conserve energy, while cloud-based platforms facilitate remote monitoring and fault detection for efficient maintenance.</p>
+        <p>Solar panels typically use silicon-based photovoltaic cells, with ongoing research into perovskite and thin-film materials to improve efficiency and reduce costs. The choice of materials affects the panel's sensitivity to light spectrum and durability under environmental stresses.</p>
+        <p>Sensor algorithms integrate data from motion detectors, ambient light sensors, and timers to dynamically adjust LED brightness and operating schedules. These algorithms optimize energy consumption while ensuring adequate illumination for pedestrian and vehicular safety.</p>
+        <p>Urban deployment examples include smart street lighting networks in cities that reduce energy costs and carbon footprint. These systems are often integrated with municipal IoT infrastructures, enabling centralized control, fault reporting, and adaptive lighting strategies based on traffic patterns and weather conditions.</p>
+      </div>
+    </section>
+
+    <!-- Activity 3 -->
+    <section id="activity3">
+      <div class="activity-card green">
+        <h2>Activity 3: Waste-to-Energy Conversion (Pyrolysis)</h2>
+        <img src="images/6.jpg" alt="Waste to energy diagram">
+        <p><strong>Source of Energy:</strong> Municipal and organic waste materials.</p>
+        <p><strong>Conversion:</strong> Pyrolysis converts waste into syngas and bio-oil for electricity generation.</p>
+        <p><strong>Utilization:</strong> Gas and oil used as fuel; residues serve as soil conditioners.</p>
+        <p><strong>Relevance:</strong> Tackles waste management while creating renewable power.</p>
+        <h3>Technical Insight</h3>
+        <p>Computational models and sensor networks monitor pyrolysis conditions in real-time, enabling precise temperature control and process optimization to enhance energy yield and reduce emissions.</p>
+        <p>Pyrolysis is a thermochemical decomposition process occurring in an oxygen-limited environment, breaking down complex organic materials into simpler compounds such as syngas (a mixture of hydrogen, carbon monoxide, and methane), bio-oil, and char. The reaction temperature and residence time critically influence product composition and energy content.</p>
+        <p>The by-products have diverse applications: syngas can be combusted for electricity or used as a chemical feedstock; bio-oil serves as a renewable fuel; and char can be applied as a soil amendment to improve fertility and sequester carbon. Efficient separation and processing of these outputs are essential to maximize the system's sustainability benefits.</p>
+        <p>Data-driven plant monitoring employs sensor arrays measuring temperature, pressure, gas composition, and feedstock characteristics. Advanced control algorithms adjust operational parameters to maintain optimal pyrolysis conditions. Integration with cloud-based analytics supports predictive maintenance, process scaling, and environmental compliance reporting.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Arth Joshi | RA2311003012146 | Section O2 | Clean Energy Concepts
+  </footer>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('main section');
+      const tabs = document.querySelectorAll('.tab-button');
+      sections.forEach(sec => sec.classList.remove('active-section'));
+      tabs.forEach(tab => tab.classList.remove('active'));
+      document.getElementById(id).classList.add('active-section');
+      event.target.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
